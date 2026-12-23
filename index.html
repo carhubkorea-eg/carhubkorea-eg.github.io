@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CarHub Korea | سيارات مستعملة من كوريا</title>
+<meta name="description" content="CarHub Korea بيجمعلك إعلانات السيارات المستعملة من أكبر مواقع البيع في كوريا في مكان واحد، بالصور والأسعار ولينك الإعلان الأصلي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem("ch-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--ink:#0d1117;--ink2:#424a57;--mute:#6e7684;--line:#e7e9ee;--bg:#f5f6f8;--card:#fff;--soft:#f1f3f6;--chipA:#eceff3;--red:#e11d48;--redD:#be123c;--blue:#1e40af;--dark:#0a0d14;--ok:#16a34a;--r:16px;--sh:0 1px 2px #0d11170a,0 8px 24px #0d111712;color-scheme:light}
+:root[data-theme=dark]{--ink:#eef1f6;--ink2:#c3cad5;--mute:#8a93a3;--line:#232a36;--bg:#0a0d14;--card:#111620;--soft:#171d29;--chipA:#1c2331;--dark:#05070b;--sh:0 1px 2px #0006,0 10px 30px #0008;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Cairo,"IBM Plex Sans Arabic",sans-serif;line-height:1.15;margin:0;letter-spacing:-.01em}
+a{color:inherit}button,select,input{font:inherit;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:lang(ko) body,:lang(ko) h1,:lang(ko) h2,:lang(ko) h3{font-family:"Noto Sans KR",sans-serif}
+:lang(en) body,:lang(en) h1,:lang(en) h2,:lang(en) h3{font-family:Inter,sans-serif}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--card) 86%,transparent);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px Cairo,sans-serif;direction:ltr;white-space:nowrap;color:var(--ink)}
+.logo b{color:var(--red)}
+.top nav{display:flex;gap:2px;margin-inline-start:auto}
+.top nav a{text-decoration:none;color:var(--ink2);font-weight:500;padding:8px 12px;border-radius:10px;white-space:nowrap;font-size:15px}
+.top nav a:hover{background:var(--soft);color:var(--ink)}
+.cta{background:var(--ink);color:var(--bg)!important;font-weight:600!important}
+.cta:hover{background:var(--ink)!important;opacity:.9}
+.lang{display:flex;background:var(--soft);border-radius:10px;padding:3px;flex:none}
+.lang button{border:0;background:transparent;color:var(--mute);padding:0 10px;height:32px;border-radius:8px;cursor:pointer;font-weight:700;font-size:13px}
+.lang button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0002}
+.theme{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center;flex:none}
+.theme svg{width:19px;height:19px}
+:root[data-theme=dark] .sun{display:none}:root:not([data-theme=dark]) .moon{display:none}
+@media(max-width:860px){.top nav a:not(.cta){display:none}}
+@media(max-width:560px){.top .cta{display:none}.top .wrap{gap:8px}.logo{font-size:18px}}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 500px at 85% -10%,#e11d4822,transparent 60%),radial-gradient(900px 500px at 0% 120%,#1e40af22,transparent 60%),var(--dark);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:64px 104px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#ffffff10;border:1px solid #ffffff1f;border-radius:999px;padding:6px 14px;font-size:13.5px;color:#d6dbe4}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e30;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #22c55e10}}
+.hero h1{font-size:clamp(34px,4.6vw,58px);font-weight:800;margin:20px 0 14px}
+.hero h1 span{background:linear-gradient(90deg,#fb7185,#e11d48);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#b8c0cd;font-size:17.5px;max-width:34em;margin:0}
+.kpis{display:flex;gap:34px;flex-wrap:wrap;margin-top:34px}
+.kpis div{font-size:13.5px;color:#98a1b0}
+.kpis strong{display:block;font:800 30px Cairo,Inter,sans-serif;color:#fff;letter-spacing:-.02em}
+.feat{position:relative;border-radius:22px;overflow:hidden;background:#111827;box-shadow:0 30px 80px #0009;aspect-ratio:4/3;cursor:pointer;border:1px solid #ffffff14}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.feat:hover img{transform:scale(1.03)}
+.feat .ov{position:absolute;inset:auto 0 0 0;padding:22px;background:linear-gradient(0deg,#000d,#0000);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.feat .tag{position:absolute;top:16px;inset-inline-start:16px;background:#fff;color:#0d1117;font-weight:700;font-size:12.5px;border-radius:999px;padding:5px 12px}
+.feat h3{font-size:22px}.feat small{color:#cbd2dc}
+.feat .p{font:800 26px Cairo,Inter,sans-serif;white-space:nowrap}.feat .p span{font-size:13px;font-weight:500;color:#cbd2dc;margin-inline-start:4px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-block:44px 96px}.feat{display:none}}
+
+/* search card */
+.sbar{position:relative;z-index:5;margin-top:-62px}
+.search{display:grid;grid-template-columns:2fr 1fr auto;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:var(--sh)}
+.search input,.search select{border:1px solid var(--line);background:var(--soft);border-radius:12px;height:54px;padding:0 16px;font-size:16px;width:100%;color:var(--ink)}
+.search button{border:0;background:var(--red);color:#fff;border-radius:12px;padding:0 30px;font-weight:700;font-size:16px;cursor:pointer;height:54px}
+.search button:hover{background:var(--redD)}
+@media(max-width:760px){.search{grid-template-columns:1fr}.search input,.search button{grid-column:1/-1}}
+
+/* brand tabs + models */
+.brands{padding-top:28px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.tab{display:flex;align-items:center;gap:14px;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:16px 18px;cursor:pointer;text-align:start;transition:border-color .2s,box-shadow .2s}
+.tab:hover{box-shadow:var(--sh)}
+.tab b{font:800 19px Cairo,Inter,sans-serif;display:block}.tab small{color:var(--mute)}
+.tab .lg{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font:800 14px Inter,sans-serif;color:#fff;flex:none;direction:ltr;letter-spacing:.02em}
+.tab[aria-selected=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+@media(max-width:600px){.tabs{gap:8px}.tab{flex-direction:column;gap:6px;padding:12px;text-align:center}.tab b{font-size:15px}.tab .lg{width:40px;height:40px}}
+.models{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:6px}
+.chip{flex:none;display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 15px;cursor:pointer;font-weight:600;font-size:14px;white-space:nowrap}
+.chip small{color:var(--mute);font-weight:500}
+.chip:hover{border-color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip[aria-pressed=true] small{color:inherit;opacity:.7}
+
+/* layout */
+.main{display:grid;grid-template-columns:272px minmax(0,1fr);gap:28px;padding-block:24px 70px}
+.side{position:sticky;top:86px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;max-height:calc(100vh - 106px);overflow:auto}
+.side h3{font-size:17px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.side h3 button{border:0;background:none;color:var(--red);font-size:13.5px;cursor:pointer;font-weight:600}
+.fg{border-top:1px solid var(--line);padding:15px 0}
+.fg label,.fg legend{display:block;font-weight:600;font-size:14px;margin-bottom:8px;padding:0}
+.fg fieldset{border:0;margin:0;padding:0}
+.fg select,.fg input[type=number]{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--soft);padding:0 10px;font-size:16px;color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1px solid var(--line);background:var(--card);border-radius:9px;padding:6px 12px;font-size:13.5px;cursor:pointer}
+.opt[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}
+.fav-t{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;cursor:pointer;font-weight:600}
+.fav-t[aria-pressed=true]{border-color:var(--red);color:var(--red)}
+.closeF{display:none}
+@media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}
+ .side{position:fixed;top:0;inset-inline-start:0;bottom:0;width:min(340px,90vw);max-height:none;border-radius:0;z-index:60;transform:translateX(105%);transition:transform .25s;box-shadow:0 0 40px #0005}
+ [dir=ltr] .side{transform:translateX(-105%)}.side.open,[dir=ltr] .side.open{transform:none}
+ .closeF{display:block;width:100%;margin-top:12px;height:48px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700}}
+.scrim{display:none;position:fixed;inset:0;background:#0008;z-index:55}.scrim.on{display:block}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.bar h2{font-size:24px}
+.bar .count{color:var(--mute);font-size:14.5px;background:var(--chipA);border-radius:999px;padding:2px 10px}
+.bar .sp{margin-inline-start:auto;display:flex;gap:8px;align-items:center}
+.bar select,.fbtn{height:42px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 12px;color:var(--ink)}
+.fbtn{display:none;font-weight:600;cursor:pointer}
+@media(max-width:980px){.fbtn{display:inline-flex;align-items:center}}
+.active{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.active:empty{display:none}
+.active button{border:0;background:var(--chipA);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+.active button::after{content:" ✕";color:var(--mute)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:20px}
+.car{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s,border-color .25s;cursor:pointer}
+.car:hover{box-shadow:var(--sh);transform:translateY(-3px);border-color:transparent}
+.ph{position:relative;aspect-ratio:16/11;background:var(--soft);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.car:hover .ph img{transform:scale(1.04)}
+.ph::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(0deg,#0007,#0000);pointer-events:none}
+.badges{position:absolute;top:10px;inset-inline-start:10px;display:flex;gap:6px;z-index:2;flex-wrap:wrap}
+.bdg{background:#fffffff2;color:#0d1117;font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px}
+.bdg.g{background:#16a34a;color:#fff}.bdg.r{background:#e11d48;color:#fff}
+.fav{position:absolute;top:8px;inset-inline-end:8px;z-index:3;width:36px;height:36px;border-radius:50%;border:0;background:#fffffff0;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 8px #0003;color:#0d1117}
+.fav svg{width:18px;height:18px}.fav[aria-pressed=true]{color:#e11d48}.fav[aria-pressed=true] path{fill:currentColor}
+.ph .n{position:absolute;bottom:10px;inset-inline-end:10px;z-index:2;color:#fff;font-size:12px;font-weight:600;direction:ltr}
+.ph .yr{position:absolute;bottom:10px;inset-inline-start:12px;z-index:2;color:#fff;font:700 13px Inter,sans-serif}
+.ph .nav{position:absolute;top:50%;translate:0 -50%;z-index:3;width:34px;height:34px;border-radius:50%;border:0;background:#fffffff0;color:#0d1117;cursor:pointer;opacity:0;transition:opacity .2s;font-size:18px;line-height:1}
+.car:hover .nav{opacity:1}.ph .prev{right:8px}.ph .next{left:8px}[dir=ltr] .ph .prev{right:auto;left:8px}[dir=ltr] .ph .next{left:auto;right:8px}
+@media(hover:none){.ph .nav{opacity:.9}}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.cb h3{font-size:16.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trim{font-size:13.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.specl{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px;padding:0;list-style:none}
+.specl li{font-size:12.5px;color:var(--ink2);background:var(--soft);border-radius:8px;padding:3px 9px;white-space:nowrap}
+.pr{display:flex;align-items:baseline;gap:6px;margin-top:6px}
+.pr strong{font:800 24px Cairo,Inter,sans-serif;letter-spacing:-.02em}
+.pr span{font-size:13px;color:var(--mute)}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;height:42px;border-radius:11px;font-weight:600;font-size:14px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.b1{background:var(--red);color:#fff}.b1:hover{background:var(--redD)}
+.b2{background:var(--card);border:1px solid var(--line)}.b2:hover{border-color:var(--mute)}
+.more{display:block;margin:30px auto 0;height:50px;padding:0 36px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;box-shadow:var(--sh)}
+.more:hover{border-color:var(--ink)}
+.empty{display:none;text-align:center;padding:60px 20px;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:var(--r)}
+
+/* trust + how + faq + footer */
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:6px}
+.trust div{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.trust i{width:40px;height:40px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-style:normal;font-size:18px;flex:none}
+.trust b{display:block;font-size:14.5px}.trust small{color:var(--mute);font-size:13px}
+@media(max-width:900px){.trust{grid-template-columns:1fr 1fr}}
+.how{background:var(--card);border-block:1px solid var(--line);padding:70px 0}
+.how h2,.faq h2{font-size:32px;margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 32px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps div{padding:24px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--ink);color:var(--bg);font:800 17px Inter,sans-serif;margin-bottom:14px}
+.steps h3{font-size:17px;margin-bottom:6px}.steps p{margin:0;color:var(--ink2);font-size:14.5px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.faq{padding:70px 0}.faq .wrap{max-width:900px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::after{content:"+";font-size:20px;color:var(--mute)}.faq details[open] summary::after{content:"–"}
+.faq details p{margin:10px 0 0;color:var(--ink2)}
+footer{background:var(--dark);color:#98a1b0;padding:44px 0 28px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer .logo{color:#fff}footer h4{color:#fff;margin:0 0 10px;font-size:15px}
+footer a{display:block;text-decoration:none;color:#98a1b0;margin:6px 0}footer a:hover{color:#fff}
+footer p{max-width:40em;margin:10px 0 0}
+footer .bot{border-top:1px solid #ffffff14;margin-top:28px;padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px}
+@media(max-width:700px){footer .cols{grid-template-columns:1fr}}
+
+/* dialog */
+dialog{background:var(--card);color:var(--ink);border:0;padding:0;border-radius:22px;width:min(1040px,95vw);max-height:92vh;overflow:auto;box-shadow:0 30px 80px #0008}
+dialog::backdrop{background:#05070bcc;backdrop-filter:blur(3px)}
+.md{display:grid;grid-template-columns:1.4fr 1fr}
+.mg{background:#05070b;position:relative}
+.mg .big{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.th{display:flex;gap:6px;padding:10px;overflow-x:auto}
+.th img{width:80px;height:58px;object-fit:cover;border-radius:8px;opacity:.5;cursor:pointer;flex:none;border:2px solid transparent}
+.th img[aria-current=true]{opacity:1;border-color:#fff}
+.mi{padding:28px;display:flex;flex-direction:column;gap:12px}
+.mi h3{font-size:25px}.mi .pr strong{font-size:32px}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:4px 0}
+.dsc{margin:2px 0;line-height:1.75;font-size:14.5px}.dsc h4{margin:0 0 4px;font-size:14px;color:var(--mute);font-weight:600}.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.opts span{background:var(--chipA);border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:600}
+.specs div{background:var(--card);padding:11px 13px}.specs dt{font-size:12.5px;color:var(--mute)}.specs dd{margin:0;font-weight:600}
+.x{position:absolute;top:12px;left:12px;width:40px;height:40px;border-radius:50%;border:0;background:#fffffff0;color:#0d1117;font-size:18px;cursor:pointer;z-index:2}
+[dir=ltr] .x{left:auto;right:12px}
+.meta{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.md{grid-template-columns:1fr}}
+
+/* refinements */
+.kick{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--red);text-transform:uppercase}
+.cb h3{font-size:18px;margin-top:2px}
+.specl{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0!important;margin:10px 0 6px!important;gap:10px!important;flex-wrap:nowrap!important;overflow:hidden}
+.specl li{background:none!important;padding:0!important;font-size:13px;color:var(--ink2)}
+.specl li+li{border-inline-start:1px solid var(--line);padding-inline-start:10px!important}
+.ph{aspect-ratio:4/3}
+.ph::after{display:none}
+.bdg{background:#0d1117d9;color:#fff;backdrop-filter:blur(6px);font-weight:600;padding:4px 10px;font-size:11.5px}
+.ph .n{background:#0d1117b3;border-radius:6px;padding:2px 8px}
+.fav{width:34px;height:34px;background:#ffffffe6}
+.pr strong{font-size:26px}
+.acts{grid-template-columns:1.2fr 1fr}
+.b1{background:var(--ink);color:var(--bg)}.b1:hover{background:var(--ink);opacity:.88}
+.car{border-radius:18px}
+.car:hover{transform:translateY(-4px)}
+.grid{gap:22px}
+.models{scrollbar-width:none;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);padding-inline:6px}
+.models::-webkit-scrollbar{display:none}
+.chip{padding:8px 16px;font-size:14px;background:var(--card)}
+.tabs{display:inline-grid;grid-template-columns:repeat(3,auto);gap:4px;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:5px;margin-bottom:16px}
+.tab{border:0;background:transparent;padding:9px 18px;border-radius:12px;gap:10px;box-shadow:none!important}
+.tab .lg{width:32px;height:32px;border-radius:9px;font-size:11px}
+.tab b{font-size:15.5px;display:inline}.tab small{font-size:12.5px;margin-inline-start:6px}
+.tab[aria-selected=true]{background:var(--card);box-shadow:0 1px 3px #0d111722,0 4px 12px #0d11170f!important}
+@media(max-width:600px){.tabs{display:grid;grid-template-columns:repeat(3,1fr)}.tab{flex-direction:row;padding:8px;justify-content:center}.tab .lg{display:none}.tab small{display:block;margin:0}}
+.brands{padding-top:34px}
+.side{border-radius:18px}
+.bar h2{font-size:26px}
+.how{background:var(--bg);border:0}
+.steps div{background:var(--card)}
+.desc{margin:8px 0 0;font-size:13px;line-height:1.65;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ddesc{margin:4px 0 0;font-size:14.5px;line-height:1.8}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#fff"/><path d="M1 17a16 16 0 0 1 32 0a8 8 0 0 1-16 0a8 8 0 0 0-16 0z" fill="#d7263d"/><path d="M33 17a16 16 0 0 1-32 0a8 8 0 0 1 16 0a8 8 0 0 0 16 0z" fill="#1d4ed8"/></svg>CarHub <b>Korea</b></a>
+  <nav><a href="#brands" data-t="navBrands"></a><a href="#how" data-t="navHow"></a><a href="#faq" data-t="navFaq"></a><a class="cta" href="#results" data-t="navCta"></a></nav>
+  <div class="lang" id="lang" role="group" aria-label="Language"><button type="button" data-l="ar">ع</button><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한</button></div>
+  <button class="theme" id="theme" type="button" data-ta="themeLbl"><svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+</div></header>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><i></i><span id="updEye"></span></span>
+      <h1 data-th="h1"></h1>
+      <p data-t="lead"></p>
+      <div class="kpis"><div><strong id="kCount">—</strong><span data-t="kCars"></span></div><div><strong id="kH">—</strong><span data-t="hyundai"></span></div><div><strong id="kK">—</strong><span data-t="kia"></span></div><div><strong id="kMin">—</strong><span data-t="kMin"></span></div></div>
+    </div>
+    <div class="feat" id="feat" tabindex="0"></div>
+  </div>
+</section>
+<div class="wrap sbar">
+  <form class="search" id="heroSearch">
+    <input id="hq" type="search" data-tp="ph">
+    <select id="hb"></select>
+    <button type="submit" data-t="search"></button>
+  </form>
+</div>
+<section class="brands" id="brands"><div class="wrap"><div class="tabs" id="tabs" role="tablist"></div><div class="models" id="brandChips"></div></div></section>
+<div class="wrap main" id="results">
+  <aside class="side" id="side">
+    <h3><span data-t="filters"></span> <button type="button" id="clearAll" data-t="clear"></button></h3>
+    <div class="fg" style="border-top:0;padding-top:4px"><button type="button" class="fav-t" id="favT" aria-pressed="false"><span data-t="favs"></span><span id="favN">0</span></button></div>
+    <div class="fg"><label for="fb" data-t="model"></label><select id="fb"></select></div>
+    <div class="fg"><fieldset><legend data-t="year"></legend><div class="two"><select id="fy1"></select><select id="fy2"></select></div></fieldset></div>
+    <div class="fg"><fieldset><legend data-t="price"></legend><div class="two"><input id="fp1" type="number" min="0" inputmode="numeric" data-tp="from"><input id="fp2" type="number" min="0" inputmode="numeric" data-tp="to"></div></fieldset></div>
+    <div class="fg"><label for="fk" data-t="kmMax"></label><select id="fk"></select></div>
+    <div class="fg"><fieldset><legend data-t="fuel"></legend><div class="opts" id="ff"></div></fieldset></div>
+    <button class="closeF" type="button" id="closeF" data-t="showRes"></button>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <section aria-live="polite">
+    <div class="bar"><h2 data-t="listTitle"></h2><span class="count" id="cnt"></span>
+      <div class="sp"><button class="fbtn" type="button" id="openF" data-t="filters"></button><select id="sort"></select></div></div>
+    <div class="active" id="act"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty"><h3 data-t="emptyT"></h3><p data-t="emptyP"></p></div>
+    <button class="more" type="button" id="more" data-t="more"></button>
+  </section>
+</div>
+<section class="how" id="how"><div class="wrap">
+  <h2 data-t="howT"></h2><p class="sub" data-t="howS"></p>
+  <div class="steps"><div><h3 data-t="s1t"></h3><p data-t="s1p"></p></div><div><h3 data-t="s2t"></h3><p data-t="s2p"></p></div><div><h3 data-t="s3t"></h3><p data-t="s3p"></p></div><div><h3 data-t="s4t"></h3><p data-t="s4p"></p></div></div>
+</div></section>
+<section class="faq" id="faq"><div class="wrap">
+  <h2 data-t="faqT"></h2><p class="sub" data-t="faqS"></p>
+  <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+  <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+  <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+</div></section>
+<footer><div class="wrap"><div class="cols"><div><a class="logo" href="#">CarHub <b>Korea</b></a><p data-t="foot"></p></div><div><h4 data-t="fBrowse"></h4><a href="#results" data-t="all"></a><a href="#brands" data-t="hyundai" id="fH"></a><a href="#brands" data-t="kia" id="fK"></a></div><div><h4 data-t="fHelp"></h4><a href="#how" data-t="navHow"></a><a href="#faq" data-t="navFaq"></a><a href="https://www.encar.com" target="_blank" rel="noopener">Encar</a><a href="https://www.autobellglobal.com" target="_blank" rel="noopener">Autobell Global</a><a href="https://www.kcar.com" target="_blank" rel="noopener">Kcar</a><a href="https://cpo.kia.com" target="_blank" rel="noopener">Kia Certified</a><a href="https://certified.hyundai.com" target="_blank" rel="noopener">Hyundai Certified</a></div></div><div class="bot"><span>© 2026 CarHub Korea</span><span id="upd"></span></div></div></footer>
+<dialog id="dlg"><div class="md"><div class="mg"><button class="x" id="dx">✕</button><img class="big" id="dImg" alt=""><div class="th" id="dTh"></div></div><div class="mi" id="dInfo"></div></div></dialog>
+<script>{const v=Math.floor(Date.now()/60000);document.write('<script src="i18n.js?v='+v+'"><\/script><script src="data.js?v='+v+'"><\/script><script src="data_aw.js?v='+v+'"><\/script><script src="data_all.js?v='+v+'"><\/script><script src="data_ext.js?v='+v+'"><\/script>')}</script>
+<script>
+{
+const D=window.CARHUB_DATA||{cars:[]},DI=window.CH_DICT,UI=window.CH_UI;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let L=(()=>{try{const v=localStorage.getItem("ch-lang");if(UI[v])return v}catch(e){}const n=(navigator.language||"").slice(0,2);return UI[n]?n:"ar"})();
+const T=(k,v={})=>String(UI[L][k]??k).replace(/\{(\w+)\}/g,(_,x)=>v[x]??"");
+const keyCache={ar:Object.keys(DI.ar).sort((a,b)=>b.length-a.length),en:Object.keys(DI.en).sort((a,b)=>b.length-a.length)};
+const memo={};
+function tr(t,l=L){if(l==="ko"||!t)return t||"";const k=l+"|"+t;if(memo[k]!=null)return memo[k];let s=t;for(const w of keyCache[l])if(s.includes(w))s=s.split(w).join(DI[l][w]);
+ s=s.replace(/(\d+)\s*세대/g,(_,n)=>DI.gen[l](n)).replace(/(\d+)\s*인승/g,(_,n)=>DI.seats[l](n)).replace(/[가-힣]+/g,"").replace(/\(\s*\)/g,"").replace(/\s+/g," ").trim();return memo[k]=s}
+const KOF={"가솔린+전기":"하이브리드","디젤+전기":"하이브리드","LPG+전기":"하이브리드","LPG(일반인 구입)":"LPG","전기":"전기차"};
+const fuelT=f=>L==="ko"?(KOF[f]||f):(DI.fuel[f]?.[L]||tr(f));
+const cityT=c=>L==="ko"?(c||"한국"):(DI.city[c]?.[L]||T("korea"));
+const brandT=b=>T(b==="h"?"hyundai":"kia");
+const enc=p=>"https://ci.encar.com/carpicture"+p+".jpg?impolicy=heightRate&rh=600&cw=800&ch=600&cg=Center";
+const cars=(D.cars||[]).map(([id,b,model,trim,fuel,year,km,price,city,ph],i)=>({i,id,b,model,trim,fuel,year:+year,km,price,city,url:"https://fem.encar.com/cars/detail/"+id,photos:(Array.isArray(ph[1])?ph[1].map(x=>ph[0]+"_"+x):ph).map(enc)}));
+const AW=window.CARHUB_AUCTION||{cars:[]},KRW=1470;
+(AW.cars||[]).forEach(a=>cars.push({...a,i:cars.length,city:"",auc:1,src:"Auctionwini",price:Math.round(a.usd*KRW/10000)}));
+const EX=window.CARHUB_EXT||{};
+const bk=m=>/쏘렌토/.test(m)?"S":/스포티지/.test(m)?"P":/투싼/.test(m)?"T":m;
+const encK=new Set(cars.map(c=>bk(c.model)+c.year+"_"+c.km));
+const exAdd=(rows,src,url,img,phone)=>(rows||[]).forEach(([id,b,model,trim,fuel,year,km,u,ph])=>encK.has(bk(model)+year+"_"+km)||cars.push({i:cars.length,id:src[0]+id,b,model,trim,fuel,year:+year,km,usd:u,price:Math.round(u*KRW/10000),city:"",src,url:url(id),phone,photos:(Array.isArray(ph[1])?ph[1].map(x=>ph[0]+"/"+x):ph).map(img)}));
+exAdd(EX.ab,"Autobell Global",id=>"https://www.autobellglobal.com/usedcar/info/"+id,p=>p,"821086770384");
+cars.forEach(c=>{if(c.src==="Autobell Global"&&/img\.kcar\.com/.test(c.photos[0]))c.photos=["img/kc/"+c.id.slice(1)+".webp"]});
+exAdd(EX.aw,"Autowini",id=>"https://www.autowini.com/items/"+id,p=>"img/aw/"+p+".webp");
+(EX.kc||[]).forEach(([id,b,model,trim,fuel,year,km,prc,city,ph])=>encK.has(bk(model)+year+"_"+km)||cars.push({i:cars.length,id:"K"+id,b,model,trim,fuel,year:+year,km,price:prc,city,src:"Kcar",url:"https://www.kcar.com/bc/detail/carInfoDtl?i_sCarCd="+id,phone:ph||undefined,photos:["img/kc/"+id+".webp"]}));
+// كل الأسعار بالدولار (Encar بيتحوّل من الوون بسعر تقريبي)
+cars.forEach(c=>{if(c.usd==null){c.usd=Math.round(c.price*10000/KRW/10)*10;c.conv=1}c.price=c.usd});
+// بنزين وهايبرد بس
+// القايمة الموحّدة (من 7 لـ 15 صورة لكل سيارة + وصف مختصر)
+if(window.CARHUB_ALL){const P={E:p=>"https://ci.encar.com/carpicture"+p+"?impolicy=heightRate&rh=720&cw=1080&ch=720&cg=Center",K:p=>"https://cpo-cdn.kia.com/public/product/merchandising/"+p,H:p=>"https://certified-static.hyundai.com/contents/goods/shootConts/tobepic/02/"+p,A:p=>"https://cdn.autobellglobal.com/images/"+p,L:p=>"img/"+p,U:p=>p};
+ cars.splice(0,cars.length,...window.CARHUB_ALL.cars.map(([id,src,b,model,ar,en,ko,fuel,year,km,usd,phone,url,ph,d])=>({id,src,b,model,trim:"",nm:{ar,en,ko},fuel,year,km,usd,price:usd,conv:src!=="Autobell Global",city:"",phone,url,d,photos:ph.map(x=>P[x[0]](x.slice(1)))})))}
+for(let k=cars.length-1;k>=0;k--)if(!["가솔린","가솔린+전기"].includes(cars[k].fuel))cars.splice(k,1);cars.forEach((c,k)=>c.i=k);
+const baseKo=m=>m.replace(/\s*\(.*?\)/g,"").replace(/\s*\d+세대.*$/,"").replace(/\s*(하이브리드|일렉트릭)$/,"").replace(/^(디 올 뉴|더 올 뉴|올 뉴|베리 뉴|더 뉴|뉴|더|디)\s+/,"").trim();
+cars.forEach(c=>c.base=baseKo(c.model));
+const n=x=>Number(x).toLocaleString("en-US");
+const mil=p=>(p/100).toLocaleString("en-US",{maximumFractionDigits:1});
+const years=[...new Set(cars.map(c=>c.year))].sort((a,b)=>b-a);
+const fuels=["가솔린","가솔린+전기"].filter(f=>cars.some(c=>c.fuel===f));
+const cnt=b=>cars.filter(c=>!b||c.b===b).length;
+const st={q:"",b:"",m:"",y1:0,y2:0,p1:0,p2:0,k:0,f:new Set(),sort:"new"};
+const usd=x=>"$"+n(x);
+const endT=c=>new Date(c.ends).toLocaleString(UI[L].locale,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+const prH=c=>`<strong>${usd(c.usd)}</strong><span>${T(c.auc?"bid":c.conv?"usdA":"usdL")}</span>`;
+const sellerU=c=>!c.phone?c.url:/^tel:/.test(c.phone)?c.phone:"https://wa.me/"+c.phone+"?text="+encodeURIComponent(c.url);
+const M=c=>c.nm?(c.nm[L]||c.nm.ar):tr(c.model);const TR=c=>c.nm?"":tr(c.trim);
+const PAGE=24;let shown=PAGE,list=[];
+const o=(v,t)=>`<option value="${esc(v)}">${esc(t??v)}</option>`;
+function ago(iso){const d=new Date(iso);if(isNaN(d))return"";const m=Math.round((Date.now()-d)/60000);return m<60?T("minAgo",{n:Math.max(m,1)}):m<1440?T("hrAgo",{n:Math.round(m/60)}):d.toLocaleDateString(UI[L].locale)}
+function applyLang(){
+ const h=document.documentElement;h.lang=L;h.dir=UI[L].dir;document.title=UI[L].title;
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T(e.dataset.t));
+ document.querySelectorAll("[data-th]").forEach(e=>e.innerHTML=T(e.dataset.th));
+ document.querySelectorAll("[data-tp]").forEach(e=>e.placeholder=T(e.dataset.tp));
+ document.querySelectorAll("[data-ta]").forEach(e=>e.setAttribute("aria-label",T(e.dataset.ta)));
+ document.querySelectorAll("#lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===L)));
+ $("dx").setAttribute("aria-label",T("close"));
+ $("hb").innerHTML=o("",T("bothBrands"))+o("h",T("hyundai"))+o("k",T("kia"));
+ $("fy1").innerHTML=o("",T("from"))+[...years].reverse().map(y=>o(y)).join("");$("fy2").innerHTML=o("",T("to"))+years.map(y=>o(y)).join("");
+ $("fy1").value=st.y1||"";$("fy2").value=st.y2||"";
+ $("fk").innerHTML=o("",T("anyKm"))+[30000,60000,100000,150000].map(v=>o(v,T("lessKm",{n:n(v)}))).join("");$("fk").value=st.k||"";
+ $("sort").innerHTML=[["new","sNew"],["cheap","sCheap"],["exp","sExp"],["km","sKm"]].map(([v,k])=>o(v,T(k))).join("");$("sort").value=st.sort;
+ $("ff").innerHTML=fuels.map(f=>`<button type="button" class="opt" aria-pressed="${st.f.has(f)}" data-v="${esc(f)}">${esc(fuelT(f))}</button>`).join("");
+ $("updEye").textContent=D.updated?T("eyeUpd",{t:ago(D.updated)}):T("eye");
+ $("upd").textContent=D.updated?T("lastUpd",{t:new Date(D.updated).toLocaleString(UI[L].locale)}):"";
+ feat();render();
+}
+$("kCount").textContent=n(cars.length);$("kH").textContent=n(cnt("h"));$("kK").textContent=n(cnt("k"));
+$("kMin").textContent=cars.length?usd(Math.min(...cars.map(c=>c.price))):"—";
+const featPool=cars.filter(c=>/쏘렌토|스포티지|투싼/.test(c.model)).slice(0,8);let fi=0;
+function feat(){const c=featPool[fi%featPool.length]||cars[0];if(!c)return;$("feat").dataset.i=c.i;$("feat").innerHTML=`<img src="${esc(c.photos[0])}" alt="${esc(name(c))}"><span class="tag">${esc(T("featTag"))}</span><div class="ov"><div><h3>${esc(name(c))}</h3><small>${c.year} · ${n(c.km)} ${T("km")} · ${esc(fuelT(c.fuel))}</small></div><div class="p">${usd(c.usd)}</div></div>`}
+setInterval(()=>{fi++;feat()},6000);
+$("feat").addEventListener("click",()=>openD(cars[+$("feat").dataset.i]));$("feat").addEventListener("keydown",e=>{if(e.key==="Enter")openD(cars[+$("feat").dataset.i])});
+let favs=new Set();try{favs=new Set(JSON.parse(localStorage.getItem("ch-favs")||"[]"))}catch(e){}
+const saveFav=()=>{try{localStorage.setItem("ch-favs",JSON.stringify([...favs]))}catch(e){}$("favN").textContent=favs.size};
+st.fav=false;
+function tabs(){
+ $("tabs").innerHTML=[["","all","#0e1116","H·K"],["h","hyundai","#0b3d91","H"],["k","kia","#05141f","KIA"]].map(([v,k,c,l])=>`<button type="button" class="tab" role="tab" aria-selected="${st.b===v}" data-b="${v}"><span class="lg" style="background:${c}">${l}</span><span><b>${T(k)}</b><small>${n(cnt(v))} ${T("cars")}</small></span></button>`).join("");
+ const ms={};cars.filter(c=>!st.b||c.b===st.b).forEach(c=>ms[c.base]=(ms[c.base]||0)+1);
+ const top=Object.keys(ms).sort((a,b)=>ms[b]-ms[a]);
+ $("brandChips").innerHTML=`<button type="button" class="chip" aria-pressed="${!st.m}" data-m="">${T("allModels")}</button>`+top.map(m=>`<button type="button" class="chip" aria-pressed="${st.m===m}" data-m="${esc(m)}">${esc(tr(m))} <small>${ms[m]}</small></button>`).join("");
+ $("fb").innerHTML=o("",T("allModels"))+top.map(m=>o(m,tr(m))).join("");$("fb").value=st.m;
+}
+function filt(){
+ const q=st.q.trim().toLowerCase();
+ list=cars.filter(c=>(!q||[c.model,c.trim,tr(c.model,"ar"),tr(c.model,"en"),tr(c.trim,"ar"),tr(c.trim,"en"),...(c.nm?[c.nm.ar,c.nm.en,c.nm.ko]:[]),T(c.b==="h"?"hyundai":"kia")].join(" ").toLowerCase().includes(q))&&(!st.b||c.b===st.b)&&(!st.m||c.base===st.m)&&(!st.y1||c.year>=st.y1)&&(!st.y2||c.year<=st.y2)&&(!st.p1||c.price>=st.p1)&&(!st.p2||c.price<=st.p2)&&(!st.k||c.km<=st.k)&&(!st.f.size||st.f.has(c.fuel))&&(!st.fav||favs.has(c.id)));
+ list.sort({new:(a,b)=>b.year-a.year||a.km-b.km,cheap:(a,b)=>a.price-b.price,exp:(a,b)=>b.price-a.price,km:(a,b)=>a.km-b.km}[st.sort]);
+}
+const name=c=>brandT(c.b)+" "+M(c);
+const DESC=(()=>{
+const TR=[['Signature Gravity','سيجنتشر جرافيتي','Signature Gravity','시그니처 그래비티'],['Noblesse Gravity','نوبليس جرافيتي','Noblesse Gravity','노블레스 그래비티'],['Signature','سيجنتشر','Signature','시그니처'],['Noblesse','نوبليس','Noblesse','노블레스'],['Prestige','بريستيج','Prestige','프레스티지'],['Gravity','جرافيتي','Gravity','그래비티'],['X Line','إكس لاين','X-Line','X-Line'],['X-Line','إكس لاين','X-Line','X-Line'],['N Line','إن لاين','N Line','N Line'],['N-Line','إن لاين','N Line','N Line'],['Inspiration','إنسبيريشن','Inspiration','인스퍼레이션'],['Premium','بريميوم','Premium','프리미엄'],['Modern','مودرن','Modern','모던'],['H Pick','إتش بيك','H-Pick','H-Pick'],['H-Pick','إتش بيك','H-Pick','H-Pick'],['Exclusive','إكسكلوسيف','Exclusive','익스클루시브'],['Trendy','تريندي','Trendy','트렌디'],['30th','إصدار الـ30 سنة','30th Anniversary','30주년'],['30주년','إصدار الـ30 سنة','30th Anniversary','30주년']];
+const FAMN={Sorento:['سورينتو','Sorento','쏘렌토'],Sportage:['سبورتاج','Sportage','스포티지'],Tucson:['توسان','Tucson','투싼']};
+const S={ar:{gen:(m,y)=>`${m} موديل ${y}`,km:k=>k<1000?'شبه زيرو، ماشية أقل من 1,000 كم':k<15000?`مشي قليل جدًا (${k.toLocaleString('en-US')} كم)`:k<40000?`ماشية ${k.toLocaleString('en-US')} كم بس`:`ماشية ${k.toLocaleString('en-US')} كم`,eng:{h:'موتور 1.6 تيربو هايبرد (بنزين + كهرباء) موفّر جدًا في البنزين',t25:'موتور 2.5 تيربو بنزين قوي',g25:'موتور 2.5 بنزين',t16:'موتور 1.6 تيربو بنزين',g16:'موتور 1.6 بنزين',g20:'موتور 2.0 بنزين'},d4:'دفع رباعي (4WD)',d2:'دفع أمامي (2WD)',trim:t=>`فئة ${t}`,src:{'Kia Certified':'سيارة مستعملة معتمدة من كيا الرسمي في كوريا، ومفحوصة من الوكيل.','Hyundai Certified':'سيارة مستعملة معتمدة من هيونداي الرسمي في كوريا، ومفحوصة من الوكيل.','Autobell Global':'معروضة للتصدير على أوتوبيل جلوبال (تبع هيونداي جلوفيس)، وتقدر تكلم البايع على الواتساب.','Encar':'معروضة للبيع على إنكار، أكبر موقع سيارات مستعملة في كوريا.','Kcar':'معروضة للبيع على كي كار، من أكبر شركات السيارات المستعملة في كوريا.'},pl:p=>`السعر حوالي $${p} داخل كوريا، من غير الشحن والجمارك.`,pf:p=>`السعر $${p} FOB (تسليم الميناء في كوريا)، من غير الشحن والجمارك.`,end:'كل الصور والتفاصيل في الإعلان الأصلي.',sep:'، ',dot:'. '},
+en:{gen:(m,y)=>`${y} ${m}`,km:k=>k<1000?'nearly new, under 1,000 km':k<15000?`very low mileage (${k.toLocaleString('en-US')} km)`:`${k.toLocaleString('en-US')} km on the clock`,eng:{h:'Fuel-saving 1.6 turbo hybrid engine',t25:'2.5 turbo gasoline engine',g25:'2.5 gasoline engine',t16:'1.6 turbo gasoline engine',g16:'1.6 gasoline engine',g20:'2.0 gasoline engine'},d4:'4WD',d2:'2WD',trim:t=>`${t} trim`,src:{'Kia Certified':'Kia Certified Pre-Owned car, inspected by the dealer in Korea.','Hyundai Certified':'Hyundai Certified Pre-Owned car, inspected by the dealer in Korea.','Autobell Global':'Listed for export on Autobell Global (Hyundai Glovis); you can reach the seller on WhatsApp.','Encar':'Listed for sale on Encar, Korea\'s largest used-car marketplace.','Kcar':'Listed for sale on K Car, one of Korea\'s largest used-car dealers.'},pl:p=>`Price about $${p} in Korea, before shipping and customs.`,pf:p=>`Price $${p} FOB (Korean port), before shipping and customs.`,end:'See the original ad for all photos and details.',sep:', ',dot:'. '},
+ko:{gen:(m,y)=>`${y}년식 ${m}`,km:k=>`주행거리 ${k.toLocaleString('ko-KR')}km`,eng:{h:'1.6 터보 하이브리드',t25:'2.5 가솔린 터보',g25:'2.5 가솔린',t16:'1.6 가솔린 터보',g16:'1.6 가솔린',g20:'2.0 가솔린'},d4:'4WD',d2:'2WD',trim:t=>`${t} 트림`,src:{'Kia Certified':'기아 인증중고차로 제조사 점검을 거친 차량입니다.','Hyundai Certified':'현대 인증중고차로 제조사 점검을 거친 차량입니다.','Autobell Global':'오토벨 글로벌(현대글로비스) 수출 매물이며 판매자와 WhatsApp으로 연락할 수 있습니다.','Encar':'국내 최대 중고차 사이트 엔카의 판매 매물입니다.','Kcar':'케이카 직영 판매 매물입니다.'},pl:p=>`가격은 약 $${p}(국내 가격, 운송·통관 비용 별도)입니다.`,pf:p=>`가격은 $${p} FOB(운송·통관 비용 별도)입니다.`,end:'자세한 사진과 정보는 원본 광고에서 확인하세요.',sep:', ',dot:'. '}};
+return c=>{const s=S[L]||S.ar,en=(c.nm&&c.nm.en)||'',e=' '+en+' ',LI=L==='en'?2:L==='ko'?3:1;
+ const eng=/hybrid|HEV/i.test(e)||c.fuel==='가솔린+전기'?'h':/2\.5\s?T\b|2\.5 Gasoline Turbo|2\.5 Turbo/i.test(e)?'t25':/2\.5/.test(e)?'g25':/1\.6 (Gasoline )?Turbo|1\.6 T-GDi/i.test(e)?'t16':/2\.0/.test(e)?'g20':'g16';
+ const d=/4WD|AWD/i.test(e)?s.d4:/2WD/i.test(e)?s.d2:'';
+ const tr=TR.find(x=>e.includes(' '+x[0]+' ')||e.includes(' '+x[0]+')')||(c.model_ko||'').includes(x[0]));
+ const fk=Object.keys(FAMN).find(k=>en.includes(k)||(c.model||'').includes(FAMN[k][2]));const fam=fk?FAMN[fk][LI-1]:'';const mk=brandT(c.b);
+ const a=[s.gen(mk+' '+fam,c.year)+s.sep+s.km(c.km||0)];
+ a.push([s.eng[eng],d,tr?s.trim(tr[LI]):''].filter(Boolean).join(s.sep));
+ a.push((s.src[c.source]||'').replace(/\.$/,''));
+ if(c.usd)a.push((c.src!=='Autobell Global'?s.pl:s.pf)(c.usd.toLocaleString('en-US')).replace(/\.$/,''));
+ a.push(s.end.replace(/\.$/,''));
+ return a.filter(Boolean).join(s.dot)+'.';};
+})();
+
+const card=c=>`<article class="car" data-i="${c.i}" tabindex="0" aria-label="${esc(name(c))}">
+<div class="ph" data-k="0"><img src="${esc(c.photos[0])}" alt="${esc(name(c))}" loading="lazy">${c.auc?`<div class="badges"><span class="bdg">${T("auc")}</span></div>`:c.km<30000?`<div class="badges"><span class="bdg">${T("bLowKm")}</span></div>`:c.year>=2024?`<div class="badges"><span class="bdg">${T("bNew")}</span></div>`:""}<button class="fav" type="button" aria-pressed="${favs.has(c.id)}" aria-label="${T("favs")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-9.3-8.6C1.2 8.6 2.9 5 6.4 5c2 0 3.3 1.1 4.1 2.3h3C14.3 6.1 15.6 5 17.6 5c3.5 0 5.2 3.6 3.7 6.4C19 15.6 12 20 12 20z"/></svg></button>${c.photos.length>1?`<span class="n">1/${c.photos.length}</span><button class="nav prev" type="button" aria-label="${T("prev")}">‹</button><button class="nav next" type="button" aria-label="${T("next")}">›</button>`:""}</div>
+<div class="cb"><div class="kick">${esc(brandT(c.b))} · ${c.year}${c.src?" · "+esc(c.src):""}</div><h3>${esc(M(c))}</h3><div class="trim">${esc(TR(c))||"&nbsp;"}</div>
+<ul class="specl"><li>${n(c.km)} ${T("km")}</li><li>${esc(fuelT(c.fuel))}</li><li>${esc(cityT(c.city))}</li></ul>
+<p class="desc">${esc(DESC(c))}</p>
+<div class="pr">${prH(c)}</div>${c.auc?`<div class="trim">${T("aucEnds",{t:endT(c)})}</div>`:""}
+<div class="acts"><a class="btn b1" href="${esc(sellerU(c))}" target="_blank" rel="noopener">${T("seller")}</a><a class="btn b2" href="${esc(c.url)}" target="_blank" rel="noopener">${T("orig")}</a></div></div></article>`;
+function chips(){
+ const a=[];if(st.q)a.push(["q",T("chQ",{v:st.q})]);if(st.m)a.push(["m",tr(st.m)]);if(st.y1)a.push(["y1",T("chFrom",{v:st.y1})]);if(st.y2)a.push(["y2",T("chTo",{v:st.y2})]);if(st.p1)a.push(["p1",T("chPFrom",{v:st.p1})]);if(st.p2)a.push(["p2",T("chPTo",{v:st.p2})]);if(st.k)a.push(["k",T("lessKm",{n:n(st.k)})]);st.f.forEach(v=>a.push(["f:"+v,fuelT(v)]));
+ $("act").innerHTML=a.map(([k,t])=>`<button type="button" data-k="${esc(k)}">${esc(t)}</button>`).join("");
+}
+function render(reset){
+ if(reset)shown=PAGE;filt();chips();tabs();
+ $("grid").innerHTML=list.slice(0,shown).map(card).join("");
+ $("cnt").textContent=n(list.length)+" "+T("cars");
+ $("empty").style.display=list.length?"none":"block";
+ $("more").style.display=shown<list.length?"block":"none";
+ $("hb").value=st.b;
+}
+const sync=()=>{st.m=$("fb").value;st.y1=+$("fy1").value||0;st.y2=+$("fy2").value||0;st.p1=+$("fp1").value||0;st.p2=+$("fp2").value||0;st.k=+$("fk").value||0;st.sort=$("sort").value;render(true)};
+["fb","fy1","fy2","fp1","fp2","fk","sort"].forEach(id=>$(id).addEventListener("change",sync));
+["fp1","fp2"].forEach(id=>$(id).addEventListener("input",sync));
+$("ff").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b)return;const v=b.dataset.v;st.f.has(v)?st.f.delete(v):st.f.add(v);b.setAttribute("aria-pressed",String(st.f.has(v)));render(true)});
+$("tabs").addEventListener("click",e=>{const t=e.target.closest(".tab");if(!t)return;st.b=t.dataset.b;st.m="";render(true)});
+$("brandChips").addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;st.m=c.dataset.m;render(true);$("results").scrollIntoView()});
+$("heroSearch").addEventListener("submit",e=>{e.preventDefault();st.q=$("hq").value;st.b=$("hb").value;st.m="";render(true);$("results").scrollIntoView()});
+$("act").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k;
+ if(k.startsWith("f:")){st.f.delete(k.slice(2));document.querySelector(`#ff [data-v="${CSS.escape(k.slice(2))}"]`)?.setAttribute("aria-pressed","false")}
+ else{st[k]=k==="q"||k==="m"?"":0;const m={y1:"fy1",y2:"fy2",p1:"fp1",p2:"fp2",k:"fk",q:"hq"};if(m[k])$(m[k]).value=""}render(true)});
+$("clearAll").addEventListener("click",()=>{Object.assign(st,{q:"",m:"",y1:0,y2:0,p1:0,p2:0,k:0});st.f.clear();["hq","fy1","fy2","fp1","fp2","fk"].forEach(id=>$(id).value="");document.querySelectorAll(".opt").forEach(b=>b.setAttribute("aria-pressed","false"));render(true)});
+$("more").addEventListener("click",()=>{shown+=PAGE;render()});
+$("favT").addEventListener("click",()=>{st.fav=!st.fav;$("favT").setAttribute("aria-pressed",String(st.fav));render(true)});
+$("fH").addEventListener("click",()=>{st.b="h";st.m="";render(true)});$("fK").addEventListener("click",()=>{st.b="k";st.m="";render(true)});
+const side=$("side"),scrim=$("scrim");const openF=v=>{side.classList.toggle("open",v);scrim.classList.toggle("on",v)};
+$("openF").addEventListener("click",()=>openF(true));$("closeF").addEventListener("click",()=>openF(false));scrim.addEventListener("click",()=>openF(false));
+$("theme").addEventListener("click",()=>{const t=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=t;try{localStorage.setItem("ch-theme",t)}catch(e){}});
+$("lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;L=b.dataset.l;try{localStorage.setItem("ch-lang",L)}catch(e){}applyLang()});
+const grid=$("grid");
+// لو الصورة WebP لسه متحدّثتش، اعرض النسخة القديمة JPG
+document.addEventListener("error",e=>{const im=e.target;if(im.tagName!=="IMG")return;if(/img\/(aw|kc)\/[^/]+\.webp$/.test(im.getAttribute("src")||"")){im.src=im.getAttribute("src").replace(/\.webp$/,".jpg");return}if(im.closest&&im.closest("#grid"))im.style.opacity=".2"},true);
+function step(ph,d){const c=cars[+ph.closest(".car").dataset.i];const k=(+ph.dataset.k+d+c.photos.length)%c.photos.length;ph.dataset.k=k;ph.querySelector("img").src=c.photos[k];ph.querySelector(".n").textContent=(k+1)+"/"+c.photos.length}
+grid.addEventListener("click",e=>{const fv=e.target.closest(".fav");if(fv){e.stopPropagation();const c=cars[+fv.closest(".car").dataset.i];favs.has(c.id)?favs.delete(c.id):favs.add(c.id);fv.setAttribute("aria-pressed",String(favs.has(c.id)));saveFav();if(st.fav)render();return}const nv=e.target.closest(".nav");if(nv){e.stopPropagation();step(nv.parentNode,nv.classList.contains("next")?1:-1);return}if(e.target.closest("a"))return;const el=e.target.closest(".car");if(el)openD(cars[+el.dataset.i])});
+grid.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList.contains("car"))openD(cars[+e.target.dataset.i])});
+const dlg=$("dlg");
+// الوصف المختصر (من بيانات الإعلان الأصلي)
+const DSC={
+ ar:{h:"وصف السيارة",col:{white:"أبيض",black:"أسود",silver:"فضي",gray:"رمادي",blue:"أزرق",red:"أحمر",brown:"بني",green:"أخضر",beige:"بيج",gold:"ذهبي",orange:"برتقالي",yellow:"أصفر"},
+  o:{sun:"فتحة سقف",nav:"شاشة ملاحة",leather:"فرش جلد",hseat:"تدفئة كراسي",vseat:"تهوية كراسي",pseat:"كراسي كهربا",skey:"مفتاح ذكي",rcam:"كاميرا خلفية",av360:"كاميرا 360",psens:"حساسات ركن",hud:"شاشة على الزجاج (HUD)",trunk:"شنطة كهربا",acon:"تكييف أوتوماتيك",led:"فوانيس LED",hwheel:"تدفئة الدركسيون",wchg:"شاحن لاسلكي",scc:"مثبت سرعة ذكي",bsd:"تحذير النقطة العمياء",hipass:"جهاز Hi-pass"},
+  s:(c,d)=>{const a=[`${brandT(c.b)} ${M(c)} موديل ${c.year}، ماشية ${n(c.km)} كم`];if(d[0])a.push(`لونها ${DSC.ar.col[d[0]]}`);if(d[1])a.push(`محرك ${n(d[1])} سي سي`);if(d[2])a.push(`${d[2]} مقاعد`);return a.join("، ")+"."},ol:"أهم التجهيزات"},
+ en:{h:"About this car",col:{white:"white",black:"black",silver:"silver",gray:"gray",blue:"blue",red:"red",brown:"brown",green:"green",beige:"beige",gold:"gold",orange:"orange",yellow:"yellow"},
+  o:{sun:"Sunroof",nav:"Navigation",leather:"Leather seats",hseat:"Heated seats",vseat:"Ventilated seats",pseat:"Power seats",skey:"Smart key",rcam:"Rear camera",av360:"360° camera",psens:"Parking sensors",hud:"Head-up display",trunk:"Power tailgate",acon:"Automatic A/C",led:"LED headlights",hwheel:"Heated steering wheel",wchg:"Wireless charging",scc:"Smart cruise control",bsd:"Blind-spot warning",hipass:"Hi-pass"},
+  s:(c,d)=>{const a=[`${c.year} ${brandT(c.b)} ${M(c)} with ${n(c.km)} km`];if(d[0])a.push(`${DSC.en.col[d[0]]} paint`);if(d[1])a.push(`${n(d[1])} cc engine`);if(d[2])a.push(`${d[2]} seats`);return a.join(", ")+"."},ol:"Key features"},
+ ko:{h:"차량 소개",col:{white:"흰색",black:"검정색",silver:"은색",gray:"회색",blue:"파란색",red:"빨간색",brown:"갈색",green:"녹색",beige:"베이지",gold:"금색",orange:"주황색",yellow:"노란색"},
+  o:{sun:"선루프",nav:"내비게이션",leather:"가죽시트",hseat:"열선시트",vseat:"통풍시트",pseat:"전동시트",skey:"스마트키",rcam:"후방카메라",av360:"360도 어라운드 뷰",psens:"주차감지센서",hud:"HUD",trunk:"전동 트렁크",acon:"자동 에어컨",led:"LED 헤드램프",hwheel:"열선 스티어링 휠",wchg:"무선충전",scc:"스마트 크루즈 컨트롤",bsd:"후측방 경보",hipass:"하이패스"},
+  s:(c,d)=>{const a=[`${c.year}년식 ${brandT(c.b)} ${M(c)}, 주행 ${n(c.km)}km`];if(d[0])a.push(`${DSC.ko.col[d[0]]}`);if(d[1])a.push(`배기량 ${n(d[1])}cc`);if(d[2])a.push(`${d[2]}인승`);return a.join(", ")+"."},ol:"주요 옵션"}};
+function descH(c){const d=c.d;if(!d)return"";const X=DSC[L]||DSC.ar;const os=(d[3]||"").split(" ").filter(k=>X.o[k]);return `<div class="dsc"><h4>${X.h}</h4><p style="margin:0">${esc(X.s(c,d))}</p>${os.length?`<div class="opts" aria-label="${X.ol}">${os.map(k=>`<span>${esc(X.o[k])}</span>`).join("")}</div>`:""}</div>`}
+
+function openD(c){
+ const big=$("dImg");big.src=c.photos[0];big.alt=name(c);
+ $("dTh").innerHTML=c.photos.length>1?c.photos.map((p,i)=>`<img src="${esc(p)}" alt="${i+1}" aria-current="${i===0}">`).join(""):"";
+ $("dInfo").innerHTML=`<span class="badge" style="align-self:flex-start;background:var(--chipA);border-radius:6px;padding:3px 10px;font-size:12.5px;font-weight:700">${esc(brandT(c.b))}</span><h3>${esc(name(c))}</h3><div class="trim" style="white-space:normal">${esc(TR(c))}</div>
+ <div class="pr">${prH(c)}</div>${c.auc?`<div class="trim">${T("aucEnds",{t:endT(c)})}</div>`:""}
+ <dl class="specs"><div><dt>${T("dYear")}</dt><dd>${c.year}</dd></div><div><dt>${T("dKm")}</dt><dd>${n(c.km)} ${T("km")}</dd></div><div><dt>${T("dFuel")}</dt><dd>${esc(fuelT(c.fuel))}</dd></div><div><dt>${T("dPlace")}</dt><dd>${esc(cityT(c.city))}</dd></div></dl>
+ ${c.d?descH(c):`<p class="ddesc">${esc(DESC(c))}</p>`}
+ <div class="acts" style="margin-top:8px"><a class="btn b1" href="${esc(sellerU(c))}" target="_blank" rel="noopener">${T("seller")}</a><a class="btn b2" href="${esc(c.url)}" target="_blank" rel="noopener">${T("orig")}</a></div>
+ <p class="meta" style="margin:0">${c.auc?T("dNoteA"):c.src?T("dNoteX",{s:c.src}):T("dNote")}</p>`;
+ dlg.showModal();
+}
+$("dTh").addEventListener("click",e=>{const t=e.target.closest("img");if(!t)return;$("dImg").src=t.src;$("dTh").querySelectorAll("img").forEach(i=>i.setAttribute("aria-current",String(i===t)))});
+$("dx").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+saveFav();applyLang();render(true);
+}
+</script>
+</body>
+</html>
