@@ -246,12 +246,20 @@ dialog::backdrop{background:#05070bcc;backdrop-filter:blur(3px)}
 .chip[aria-pressed=true],.cta{background:var(--red)!important;border-color:var(--red)!important;color:#fff!important}
 .tab[aria-selected=true]{border-color:var(--red)!important;box-shadow:inset 0 0 0 1px var(--red)!important}
 footer{background:linear-gradient(135deg,#1f4c90,#193f7a)!important;color:#dbe6f7!important}
+.srcs{padding:10px 0 70px}.srcs .sub{color:var(--mute);margin:6px 0 22px}
+.srcg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.srcc{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;text-decoration:none;transition:box-shadow .2s,border-color .2s}
+.srcc:hover{box-shadow:var(--sh);border-color:var(--red)}
+.srcc b{font:800 19px Tajawal,Inter,sans-serif;direction:ltr;text-align:start}.srcc small{color:var(--mute)}
+.srcc .srcn{font-weight:700;color:var(--red)}.srcc i{font-style:normal;font-weight:700;margin-top:4px;color:var(--ink2)}
+.srcbtn{border:1px solid var(--red)!important;color:var(--red)!important}
+@media(max-width:860px){.top nav a.srcbtn{display:inline-block!important;padding:7px 10px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#fff"/><path d="M1 17a16 16 0 0 1 32 0a8 8 0 0 1-16 0a8 8 0 0 0-16 0z" fill="#d7263d"/><path d="M33 17a16 16 0 0 1-32 0a8 8 0 0 1 16 0a8 8 0 0 0 16 0z" fill="#1d4ed8"/></svg>CarHub <b>Korea</b></a>
-  <nav><a href="#brands" data-t="navBrands"></a><a href="#how" data-t="navHow"></a><a href="#faq" data-t="navFaq"></a><a class="cta" href="#results" data-t="navCta"></a></nav>
+  <nav><a href="#brands" data-t="navBrands"></a><a href="#how" data-t="navHow"></a><a href="#faq" data-t="navFaq"></a><a href="#sources" class="srcbtn" data-t="navSrc"></a><a class="cta" href="#results" data-t="navCta"></a></nav>
   <div class="lang" id="lang" role="group" aria-label="Language"><button type="button" data-l="ar">ع</button><button type="button" data-l="en">EN</button><button type="button" data-l="ko">한</button></div>
   <button class="theme" id="theme" type="button" data-ta="themeLbl"><svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
 </div></header>
@@ -305,6 +313,7 @@ footer{background:linear-gradient(135deg,#1f4c90,#193f7a)!important;color:#dbe6f
   <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
   <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
 </div></section>
+<section class="srcs" id="sources"><div class="wrap"><h2 data-t="srcT"></h2><p class="sub" data-t="srcS"></p><div class="srcg"><a class="srcc" href="https://www.encar.com" target="_blank" rel="noopener"><b>Encar</b><small data-t="sE"></small><span class="srcn" data-src="Encar"></span><i data-t="srcGo"></i></a><a class="srcc" href="https://www.kcar.com" target="_blank" rel="noopener"><b>Kcar</b><small data-t="sK"></small><span class="srcn" data-src="Kcar"></span><i data-t="srcGo"></i></a><a class="srcc" href="https://cpo.kia.com" target="_blank" rel="noopener"><b>Kia Certified</b><small data-t="sKi"></small><span class="srcn" data-src="Kia Certified"></span><i data-t="srcGo"></i></a><a class="srcc" href="https://certified.hyundai.com" target="_blank" rel="noopener"><b>Hyundai Certified</b><small data-t="sH"></small><span class="srcn" data-src="Hyundai Certified"></span><i data-t="srcGo"></i></a><a class="srcc" href="https://www.autobellglobal.com" target="_blank" rel="noopener"><b>Autobell Global</b><small data-t="sA"></small><span class="srcn" data-src="Autobell Global"></span><i data-t="srcGo"></i></a></div></div></section>
 <footer><div class="wrap"><div class="cols"><div><a class="logo" href="#">CarHub <b>Korea</b></a><p data-t="foot"></p></div><div><h4 data-t="fBrowse"></h4><a href="#results" data-t="all"></a><a href="#brands" data-t="hyundai" id="fH"></a><a href="#brands" data-t="kia" id="fK"></a></div><div><h4 data-t="fHelp"></h4><a href="#how" data-t="navHow"></a><a href="#faq" data-t="navFaq"></a><a href="https://www.encar.com" target="_blank" rel="noopener">Encar</a><a href="https://www.autobellglobal.com" target="_blank" rel="noopener">Autobell Global</a><a href="https://www.kcar.com" target="_blank" rel="noopener">Kcar</a><a href="https://cpo.kia.com" target="_blank" rel="noopener">Kia Certified</a><a href="https://certified.hyundai.com" target="_blank" rel="noopener">Hyundai Certified</a></div></div><div class="bot"><span>© 2026 CarHub Korea</span><span id="upd"></span></div></div></footer>
 <dialog id="dlg"><div class="md"><div class="mg"><button class="x" id="dx">✕</button><img class="big" id="dImg" alt=""><div class="th" id="dTh"></div></div><div class="mi" id="dInfo"></div></div></dialog>
 <script>{const v=Math.floor(Date.now()/60000);document.write('<script src="i18n.js?v='+v+'"><\/script><script src="data.js?v='+v+'"><\/script><script src="data_aw.js?v='+v+'"><\/script><script src="data_all.js?v='+v+'"><\/script><script src="data_ext.js?v='+v+'"><\/script>')}</script>
@@ -361,6 +370,7 @@ function ago(iso){const d=new Date(iso);if(isNaN(d))return"";const m=Math.round(
 function applyLang(){
  const h=document.documentElement;h.lang=L;h.dir=UI[L].dir;document.title=UI[L].title;
  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T(e.dataset.t));
+ try{const cc={};(window.CARHUB_ALL&&window.CARHUB_ALL.cars||[]).forEach(r=>cc[r[1]]=(cc[r[1]]||0)+1);document.querySelectorAll(".srcn").forEach(e=>e.textContent=(cc[e.dataset.src]||0).toLocaleString(UI[L].locale)+" "+T("cars"))}catch(e){}
  document.querySelectorAll("[data-th]").forEach(e=>e.innerHTML=T(e.dataset.th));
  document.querySelectorAll("[data-tp]").forEach(e=>e.placeholder=T(e.dataset.tp));
  document.querySelectorAll("[data-ta]").forEach(e=>e.setAttribute("aria-label",T(e.dataset.ta)));
