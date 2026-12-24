@@ -382,8 +382,9 @@ function applyLang(){
  $("fk").innerHTML=o("",T("anyKm"))+[30000,60000,100000,150000].map(v=>o(v,T("lessKm",{n:n(v)}))).join("");$("fk").value=st.k||"";
  $("sort").innerHTML=[["new","sNew"],["cheap","sCheap"],["exp","sExp"],["km","sKm"]].map(([v,k])=>o(v,T(k))).join("");$("sort").value=st.sort;
  $("ff").innerHTML=fuels.map(f=>`<button type="button" class="opt" aria-pressed="${st.f.has(f)}" data-v="${esc(f)}">${esc(fuelT(f))}</button>`).join("");
- $("updEye").textContent=D.updated?T("eyeUpd",{t:ago(D.updated)}):T("eye");
- $("upd").textContent=D.updated?T("lastUpd",{t:new Date(D.updated).toLocaleString(UI[L].locale)}):"";
+ {const U=(window.CARHUB_ALL&&window.CARHUB_ALL.updated)||D.updated;const ud=U?new Date(U).toLocaleDateString(UI[L].locale,{day:"numeric",month:"numeric",year:"numeric"}):"";
+ $("updEye").textContent=U?T("eyeUpd",{t:ud}):T("eye");
+ $("upd").textContent=U?T("lastUpd",{t:new Date(U).toLocaleString(UI[L].locale)}):"";}
  feat();render();
 }
 $("kCount").textContent=n(cars.length);$("kH").textContent=n(cnt("h"));$("kK").textContent=n(cnt("k"));
